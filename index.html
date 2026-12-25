@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AZL ID adalah brand fashion lokal asal Aceh yang menghadirkan scarf, busana, mukena, dan kerajinan kreatif dengan sentuhan modern dan identitas lokal."
+    />
+    <title>AZL ID — Modern Style, Local Heritage</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap");
+      :root {
+        --cream: #f7f3ec;
+        --paper: #fbf8f2;
+        --ink: #33271e;
+        --muted: #716659;
+        --brown: #49301f;
+        --sage: #dfe5d5;
+        --line: #e8e0d5;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--cream);
+        color: var(--ink);
+        font-family: "DM Sans", sans-serif;
+        font-size: 15px;
+        font-weight: 300;
+        line-height: 1.7;
+      }
+      body,
+      header,
+      section,
+      footer {
+        min-width: 0;
+      }
+      .skip-link {
+        position: fixed;
+        top: -60px;
+        left: 16px;
+        z-index: 100;
+        background: var(--brown);
+        color: #fff;
+        padding: 10px 14px;
+        border-radius: 0 0 6px 6px;
+        transition: top 0.2s;
+      }
+      .skip-link:focus {
+        top: 0;
+      }
+      :focus-visible {
+        outline: 3px solid #b28a61;
+        outline-offset: 4px;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .wrap {
+        width: min(1120px, 88%);
+        margin: auto;
+      }
+      .eyebrow {
+        font-size: 9px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: #6f6457;
+        margin: 0 0 12px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Playfair Display", serif;
+        font-weight: 400;
+        line-height: 1.12;
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(42px, 6vw, 70px);
+        letter-spacing: -0.04em;
+      }
+      h2 {
+        font-size: clamp(30px, 4vw, 43px);
+        letter-spacing: -0.025em;
+      }
+      h3 {
+        font-size: 20px;
+      }
+      p {
+        color: var(--muted);
+      }
+      header {
+        height: 76px;
+        display: flex;
+        align-items: center;
+        background: rgba(247, 243, 236, 0.94);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        border-bottom: 1px solid rgba(80, 60, 40, 0.05);
+        backdrop-filter: blur(12px);
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .logo {
+        flex: 0 0 auto;
+        font-family: "Playfair Display", serif;
+        font-size: 24px;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+      }
+      .logo span {
+        font-size: 9px;
+        vertical-align: top;
+        color: #716659;
+        margin-left: 2px;
+      }
+      nav {
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        padding: 5px;
+        border: 1px solid rgba(80, 60, 40, 0.07);
+        border-radius: 999px;
+        background: rgba(255, 253, 249, 0.78);
+        font-size: 11px;
+        color: #71685e;
+      }
+      nav a {
+        padding: 8px 12px;
+        border-radius: 999px;
+        white-space: nowrap;
+        transition:
+          background 0.2s,
+          color 0.2s;
+      }
+      nav a:hover,
+      nav a:focus-visible {
+        background: #eee7dc;
+        color: var(--brown);
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        padding: 12px 19px;
+        border-radius: 30px;
+        border: 1px solid #b9aa96;
+        font-size: 11px;
+        font-weight: 500;
+        transition:
+          transform 0.25s,
+          background 0.25s,
+          color 0.25s,
+          border-color 0.25s;
+      }
+      .btn.dark {
+        background: var(--brown);
+        border-color: var(--brown);
+        color: #fff;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+        background: #6a4b32;
+        color: #fff;
+        border-color: #6a4b32;
+      }
+      .menu {
+        display: none;
+        background: none;
+        border: 0;
+        color: var(--ink);
+        width: 44px;
+        height: 44px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: #fffdf9;
+        cursor: pointer;
+        font-size: 21px;
+        line-height: 1;
+      }
+      .nav-contact {
+        display: none;
+      }
+      @media (max-width: 900px) {
+        .nav {
+          gap: 14px;
+        }
+        .nav > .btn {
+          display: none;
+        }
+        .menu {
+          display: block;
+          flex: 0 0 auto;
+        }
+        nav {
+          display: none;
+          position: absolute;
+          top: calc(100% + 10px);
+          left: 5%;
+          right: 5%;
+          padding: 14px;
+          flex-direction: column;
+          gap: 4px;
+          align-items: stretch;
+          border: 1px solid var(--line);
+          border-radius: 18px;
+          background: var(--paper);
+          box-shadow: 0 18px 45px rgba(51, 39, 30, 0.12);
+        }
+        nav.open {
+          display: flex;
+        }
+        nav a {
+          padding: 12px 14px;
+          border-radius: 10px;
+        }
+        nav .nav-contact {
+          display: flex;
+          justify-content: center;
+          margin-top: 6px;
+          padding: 12px 16px;
+          background: var(--brown);
+          color: #fff;
+          font-weight: 500;
+        }
+        nav .nav-contact:hover {
+          background: #6a4b32;
+          color: #fff;
+        }
+      }
+      .hero {
+        min-height: 570px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 8%;
+        padding: 70px 0 95px;
+      }
+      .hero-copy {
+        max-width: 480px;
+      }
+      .hero h1 em {
+        font-weight: 400;
+        color: #827565;
+      }
+      .hero-copy > p {
+        max-width: 400px;
+        font-size: 13px;
+        margin: 20px 0 25px;
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .hero-visual {
+        height: 440px;
+        max-width: 390px;
+        width: 100%;
+        justify-self: center;
+        position: relative;
+      }
+      .hero-photo {
+        height: 100%;
+        overflow: hidden;
+        border-radius: 190px 190px 8px 8px;
+        background: #fff;
+      }
+      .hero-photo img {
+        object-fit: contain;
+      }
+      .hero-note {
+        position: absolute;
+        left: -35px;
+        bottom: 35px;
+        background: #fffdf9;
+        padding: 13px 17px;
+        box-shadow: 0 10px 30px #59452a12;
+        font-size: 10px;
+        line-height: 1.5;
+      }
+      .about {
+        padding: 90px 0 100px;
+        background: var(--paper);
+      }
+      .about-grid {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 12%;
+      }
+      .about-copy h3 {
+        font-size: 23px;
+        max-width: 500px;
+        line-height: 1.45;
+      }
+      .about-copy > p {
+        font-size: 12px;
+        max-width: 650px;
+        margin: 18px 0;
+      }
+      .about-visit {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 8%;
+        margin-top: 65px;
+        padding-top: 55px;
+        border-top: 1px solid var(--line);
+      }
+      .about-visit-photo {
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        border-radius: 8px;
+        background: #e6dfd3;
+      }
+      .about-visit-copy h3 {
+        max-width: 500px;
+        font-size: 27px;
+        line-height: 1.25;
+      }
+      .about-visit-copy .visit-subtitle {
+        margin: 14px 0;
+        color: #76604a;
+        font-family: "Playfair Display", serif;
+        font-size: 16px;
+        line-height: 1.45;
+      }
+      .about-visit-copy > p:not(.eyebrow):not(.visit-subtitle) {
+        max-width: 560px;
+        font-size: 12px;
+        margin: 14px 0;
+      }
+      .values {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-top: 35px;
+        padding-top: 25px;
+        border-top: 1px solid var(--line);
+      }
+      .values strong {
+        display: block;
+        font-family: "Playfair Display", serif;
+        font-size: 17px;
+        font-weight: 400;
+      }
+      .values span {
+        font-size: 10px;
+        color: var(--muted);
+      }
+      .collections {
+        padding: 90px 0 100px;
+      }
+      .section-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+        margin-bottom: 35px;
+        gap: 25px;
+      }
+      .section-head p {
+        font-size: 11px;
+        max-width: 280px;
+        margin: 0;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .product-card {
+        background: #fcfaf6;
+        border-radius: 4px 4px 38px 38px;
+        overflow: hidden;
+        padding-bottom: 22px;
+        transition: 0.3s;
+      }
+      .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px #4b382016;
+      }
+      .product-card .photo {
+        height: 360px;
+        padding: 8px;
+        background: #e9e2d7;
+      }
+      .product-card .photo img {
+        object-fit: contain;
+      }
+      .product-card h3,
+      .product-card p,
+      .product-card a {
+        margin-left: 16px;
+        margin-right: 16px;
+      }
+      .product-card h3 {
+        font-size: 18px;
+        margin-top: 17px;
+      }
+      .product-card p {
+        font-size: 10px;
+        line-height: 1.7;
+        min-height: 52px;
+      }
+      .more {
+        font-size: 9px;
+        letter-spacing: 0.04em;
+        border-bottom: 1px solid #c9bba8;
+        padding-bottom: 3px;
+      }
+      .difference {
+        background: var(--sage);
+        padding: 85px 0 95px;
+      }
+      .difference h2 {
+        margin-bottom: 48px;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+      }
+      .feature small {
+        font-size: 8px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #59624f;
+      }
+      .feature h3 {
+        font-size: 19px;
+        margin: 9px 0;
+      }
+      .feature p {
+        font-size: 10px;
+        line-height: 1.7;
+        margin: 0;
+        color: #59624f;
+      }
+      .gallery {
+        padding: 90px 0 100px;
+        background: var(--paper);
+      }
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .gallery-grid figure {
+        margin: 0;
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+        align-self: start;
+        aspect-ratio: 3 / 4;
+        border-radius: 8px;
+        background: #e9e2d7;
+      }
+      .gallery-grid figure img {
+        object-fit: contain;
+      }
+      .gallery-grid figcaption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 25px 12px 10px;
+        color: white;
+        font-size: 10px;
+        background: linear-gradient(transparent, #1d1711a8);
+      }
+      .contact {
+        padding: 90px 0 100px;
+      }
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10%;
+        align-items: center;
+      }
+      .contact-info > p {
+        font-size: 11px;
+        max-width: 350px;
+      }
+      .contact-lines {
+        margin-top: 30px;
+        max-width: 430px;
+      }
+      .contact-lines div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 10px;
+      }
+      .contact-lines a {
+        color: var(--ink);
+        border-bottom: 1px solid #b9aa96;
+      }
+      .contact-lines span:first-child {
+        color: #74685a;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        font-size: 8px;
+      }
+      .social-card {
+        background: var(--brown);
+        color: white;
+        min-height: 280px;
+        border-radius: 140px 140px 7px 7px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 35px;
+      }
+      .social-card small {
+        font-size: 8px;
+        letter-spacing: 0.18em;
+        color: #c9bba8;
+      }
+      .social-card h2 {
+        font-size: 34px;
+        color: white;
+        font-style: italic;
+        margin: 10px 0;
+      }
+      .social-card p {
+        font-size: 10px;
+        color: #d1c4b3;
+        max-width: 230px;
+      }
+      .social-card .btn {
+        background: #f8f3eb;
+        color: var(--brown);
+        border: 0;
+        margin-top: 8px;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 22px 0;
+        font-size: 9px;
+        color: #716659;
+      }
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      @media (max-width: 760px) {
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 38px;
+          padding: 60px 0 75px;
+        }
+        .hero-visual {
+          height: 390px;
+          width: min(100%, 340px);
+        }
+        .hero-note {
+          left: -10px;
+        }
+        .about-grid,
+        .about-visit,
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 35px;
+        }
+        .about-grid {
+          gap: 20px;
+        }
+        .about-visit {
+          gap: 25px;
+          margin-top: 45px;
+          padding-top: 40px;
+        }
+        .section-head {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .cards {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 12px;
+        }
+        .features {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 28px 20px;
+        }
+        .gallery-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 12px;
+        }
+        .gallery-grid figure:last-child {
+          grid-column: 1 / -1;
+          width: calc((100% - 12px) / 2);
+          justify-self: center;
+        }
+        .social-card {
+          min-height: 250px;
+        }
+      }
+      @media (max-width: 420px) {
+        .wrap {
+          width: 90%;
+        }
+        h1 {
+          font-size: 43px;
+        }
+        .cards {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+        .product-card h3 {
+          font-size: 18px;
+        }
+        .gallery-grid {
+          gap: 8px;
+        }
+        .gallery-grid figure:last-child {
+          width: calc((100% - 8px) / 2);
+        }
+        .values {
+          grid-template-columns: 1fr;
+          gap: 14px;
+        }
+        .values strong {
+          font-size: 15px;
+        }
+        .values span {
+          font-size: 12px;
+        }
+        .contact-lines div {
+          align-items: flex-start;
+        }
+        .footer-inner {
+          flex-direction: column;
+          gap: 7px;
+          text-align: center;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Lewati ke konten</a>
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="#home">AZL ID<span>®</span></a>
+        <nav id="nav" aria-label="Navigasi utama">
+          <a href="#about">Tentang</a>
+          <a href="#collections">Produk</a>
+          <a href="#gallery">Galeri</a>
+          <a href="#contact">Kontak</a>
+          <a
+            class="nav-contact"
+            href="https://wa.me/623179694026?text=Halo%20AZL%20ID%2C%20saya%20ingin%20bertanya%20tentang%20produk%20dan%20layanan."
+            target="_blank"
+            rel="noopener"
+            >Hubungi Kami via WhatsApp</a
+          >
+        </nav>
+        <a
+          class="btn dark"
+          href="https://wa.me/623179694026?text=Halo%20AZL%20ID%2C%20saya%20ingin%20bertanya%20tentang%20produk%20dan%20layanan."
+          target="_blank"
+          rel="noopener"
+          >Hubungi Kami</a
+        ><button
+          class="menu"
+          id="menu"
+          type="button"
+          aria-label="Buka menu"
+          aria-controls="nav"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="wrap hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">BY AZL_ID</p>
+          <h1>Modern<br />Style, <em>Local</em><br /><em>Heritage.</em></h1>
+          <p>
+            Menghadirkan karya fashion yang memadukan sentuhan modern,
+            kreativitas, dan kekayaan budaya lokal. Setiap koleksi dirancang
+            dengan karakter khas untuk memperkenalkan keindahan identitas lokal
+            melalui gaya yang elegan.
+          </p>
+          <div class="actions">
+            <a class="btn dark" href="#collections">Lihat Koleksi</a
+            ><a
+              class="btn"
+              href="https://wa.me/623179694026?text=Halo%20AZL%20ID%2C%20saya%20ingin%20bertanya%20tentang%20produk%20AZL%20ID."
+              target="_blank"
+              rel="noopener"
+              >Tanya Produk</a
+            >
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo">
+            <img
+              src="assets/azl-brand-hero.png"
+              alt="Logo AZL ID by Zarazalia"
+            />
+          </div>
+          <div class="hero-note">
+            Simple, timeless,<br />beautiful &amp; classy.
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="wrap about-grid">
+          <div>
+            <p class="eyebrow">Tentang Kami</p>
+            <h2>Sejarah AZL ID</h2>
+          </div>
+          <div class="about-copy">
+            <h3>
+              Berangkat dari Aceh, AZL ID merangkai kreativitas, wastra, dan
+              identitas lokal ke dalam karya fashion modern.
+            </h3>
+            <p>
+              AZL ID merupakan brand fashion lokal asal Aceh yang menghadirkan
+              berbagai produk, seperti scarf, busana, mukena, dan kerajinan
+              kreatif. Berawal dari kecintaan terhadap dunia fashion dan
+              kreativitas, AZL ID terus menghasilkan karya yang mengutamakan
+              keindahan desain, kualitas, serta ciri khas budaya lokal.
+            </p>
+            <p>
+              Dalam perjalanannya, AZL ID terus mengembangkan kreativitas dan
+              kemampuan melalui berbagai kegiatan ekonomi kreatif, di
+              antaranya pelatihan dari Kementerian Ekonomi Kreatif, Bootcamp
+              Wastra, serta partisipasi dalam Meuseuraya Festival. Berbagai
+              pengalaman tersebut menjadi kesempatan untuk mengenal lebih
+              jauh kekayaan wastra dan menggabungkannya dengan desain fashion
+              modern.
+            </p>
+            <p>
+              Melalui perpaduan kreativitas, inovasi, dan budaya lokal, AZL ID
+              berupaya menghasilkan karya yang memiliki karakter tersendiri
+              serta memperkenalkan potensi fashion lokal Aceh kepada
+              masyarakat yang lebih luas.
+            </p>
+            <div class="values">
+              <div>
+                <strong>Lokal</strong
+                ><span>Berakar dari Aceh dan kekayaan budaya Indonesia.</span>
+              </div>
+              <div>
+                <strong>Kreatif</strong
+                ><span>Menggabungkan fashion, wastra, dan kerajinan dalam karya yang menarik.</span>
+              </div>
+              <div>
+                <strong>Berkarakter</strong
+                ><span>Menghadirkan sentuhan budaya lokal melalui desain modern.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="wrap about-visit">
+          <div class="about-visit-photo">
+            <img
+              src="assets/kunjungan-kemenekraf.png"
+              alt="Perwakilan Kementerian Ekonomi Kreatif berkunjung ke AZL ID"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="about-visit-copy">
+            <p class="eyebrow">Perjalanan AZL ID</p>
+            <h3>Kunjungan Kementerian Ekonomi Kreatif</h3>
+            <p class="visit-subtitle">
+              Apresiasi dan Dukungan terhadap Pengembangan Brand Lokal
+            </p>
+            <p>
+              AZL ID mendapat kunjungan dari perwakilan Kementerian Ekonomi
+              Kreatif sebagai bagian dari perhatian dan dukungan terhadap
+              perkembangan usaha kreatif lokal. Kunjungan ini menjadi
+              kesempatan untuk memperkenalkan produk, proses kreatif, serta
+              potensi pengembangan AZL ID dalam subsektor fashion.
+            </p>
+            <p>
+              Momen ini menjadi salah satu pengalaman berharga bagi AZL ID
+              untuk terus berkembang, berinovasi, dan memperluas kontribusi
+              dalam industri ekonomi kreatif.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="collections" id="collections">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Pilihan Kami</p>
+              <h2>Koleksi Kami</h2>
+            </div>
+            <p>
+              Tiga pilihan untuk melengkapi keseharian dan momen istimewa
+              Anda.
+            </p>
+          </div>
+          <div class="cards">
+            <article class="product-card" id="product-scarf">
+              <div class="photo">
+                <img
+                  src="assets/collection-hijab.png"
+                  alt="Koleksi scarf dan hijab"
+                />
+              </div>
+              <h3>Hijab</h3>
+              <p>Penampilan yang tetap nyaman dan elegan untuk setiap momen.</p>
+              <a
+                class="more"
+                href="https://wa.me/623179694026?text=Halo%20AZL%20ID%2C%20saya%20ingin%20bertanya%20tentang%20koleksi%20Scarf%20dan%20Hijab."
+                target="_blank"
+                rel="noopener"
+                >Tanyakan koleksi →</a
+              >
+            </article>
+            <article class="product-card" id="product-baju">
+              <div class="photo">
+                <img
+                  src="assets/collection-baju.png"
+                  alt="Baju muslimah olive dengan detail motif"
+                />
+              </div>
+              <h3>Baju</h3>
+              <p>Busana muslimah dengan potongan yang anggun dan sederhana.</p>
+              <a
+                class="more"
+                href="https://wa.me/623179694026?text=Halo%20AZL%20ID%2C%20saya%20ingin%20bertanya%20tentang%20koleksi%20Baju."
+                target="_blank"
+                rel="noopener"
+                >Tanyakan koleksi →</a
+              >
+            </article>
+            <article class="product-card" id="product-mukena">
+              <div class="photo">
+                <img
+                  src="assets/collection-busana.png"
+                  alt="Model mengenakan mukena berwarna pink AZL ID"
+                />
+              </div>
+              <h3>Mukena</h3>
+              <p>Nyaman digunakan, dengan desain manis dan detail pilihan.</p>
+              <a
+                class="more"
+                href="https://wa.me/623179694026?text=Halo%20AZL%20ID%2C%20saya%20ingin%20bertanya%20tentang%20koleksi%20Mukena."
+                target="_blank"
+                rel="noopener"
+                >Tanyakan koleksi →</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="difference" id="features">
+        <div class="wrap">
+          <p class="eyebrow">Nilai Kami</p>
+          <h2>Keunggulan AZL ID</h2>
+          <div class="features">
+            <div class="feature">
+              <small>Modern Design</small>
+              <h3>Desain Modern</h3>
+              <p>
+                Menghadirkan desain yang elegan, sederhana, dan mengikuti
+                perkembangan fashion.
+              </p>
+            </div>
+            <div class="feature">
+              <small>Quality Materials</small>
+              <h3>Bahan Berkualitas</h3>
+              <p>
+                Memilih bahan yang nyaman digunakan dengan memperhatikan
+                kualitas dan karakter kain.
+              </p>
+            </div>
+            <div class="feature">
+              <small>Local Heritage</small>
+              <h3>Identitas Lokal</h3>
+              <p>
+                Mengangkat unsur budaya dan wastra lokal sebagai inspirasi
+                dalam setiap karya.
+              </p>
+            </div>
+            <div class="feature">
+              <small>Attention to Detail</small>
+              <h3>Detail Terjaga</h3>
+              <p>
+                Memperhatikan setiap detail desain dan proses pengerjaan untuk
+                menghasilkan produk yang berkualitas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Galeri</p>
+              <h2>Galeri</h2>
+            </div>
+            <p>
+              Setiap potongan menyimpan cerita, warna, dan detail khas AZL ID.
+            </p>
+          </div>
+          <div class="gallery-grid">
+            <figure>
+              <img
+                src="assets/gallery-mukena-cokelat.png"
+                alt="Mukena cokelat dengan hiasan bordir"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Mukena bordir</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="assets/gallery-baju-olive.png"
+                alt="Busana warna olive dengan aksen wastra"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Busana bernuansa wastra</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="assets/gallery-mukena-hitam.png"
+                alt="Model mengenakan mukena hitam dengan detail renda"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Mukena hitam dengan renda</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="assets/gallery-scarf-colors.png"
+                alt="Scarf AZL ID dalam beragam warna"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Pilihan warna scarf</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="assets/gallery-hijab-nude.png"
+                alt="Hijab warna nude pada manekin dengan koleksi scarf AZL ID"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Hijab nude AZL ID</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="wrap contact-grid">
+          <div class="contact-info">
+            <p class="eyebrow">Connect</p>
+            <h2>Hubungi Kami</h2>
+            <p>
+              Tanyakan koleksi, informasi produk, atau sekadar menyapa.
+              Kami senang terhubung dengan Anda.
+            </p>
+            <div class="contact-lines">
+              <div>
+                <span>WhatsApp</span>
+                <a
+                  href="https://wa.me/623179694026?text=Halo%20AZL%20ID%2C%20saya%20ingin%20bertanya%20tentang%20produk%20dan%20layanan."
+                  target="_blank"
+                  rel="noopener"
+                  >Hubungi AZL ID</a
+                >
+              </div>
+              <div>
+                <span>Instagram</span>
+                <a href="https://instagram.com/by.azl_id" target="_blank" rel="noopener">@by.azl_id</a>
+              </div>
+              <div><span>Asal Brand</span><span>Aceh, Indonesia</span></div>
+              <div><span>Layanan</span><span>Scarf, busana, mukena &amp; kerajinan</span></div>
+            </div>
+          </div>
+          <div class="social-card">
+            <small>FOLLOW ALONG</small>
+            <h2>@by.azl_id</h2>
+            <p>
+              Ikuti kabar terbaru, pilihan gaya, dan inspirasi busana di
+              Instagram kami.
+            </p>
+            <a
+              class="btn"
+              href="https://instagram.com/by.azl_id"
+              target="_blank"
+              rel="noopener"
+              >Ikuti Instagram</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span>AZL ID</span><span>Style, Heritage &amp; Made with care.</span>
+        <span>© <span id="copyright-year">2026</span> AZL ID</span>
+      </div>
+    </footer>
+    <script>
+      const menuButton = document.getElementById("menu");
+      const nav = document.getElementById("nav");
+      document.getElementById("copyright-year").textContent = String(
+        new Date().getFullYear(),
+      );
+
+      const setMenuOpen = (isOpen) => {
+        nav.classList.toggle("open", isOpen);
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.setAttribute(
+          "aria-label",
+          isOpen ? "Tutup menu" : "Buka menu",
+        );
+      };
+
+      menuButton.addEventListener("click", () => {
+        setMenuOpen(!nav.classList.contains("open"));
+      });
+
+      nav
+        .querySelectorAll("a")
+        .forEach((link) =>
+          link.addEventListener("click", () => setMenuOpen(false)),
+        );
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          setMenuOpen(false);
+        }
+      });
+    </script>
+  </body>
+</html>
